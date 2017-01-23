@@ -91,3 +91,19 @@ Most frontends feature peak indication on each channel. On a graphical frontend 
   streamed in JSON format. See section “Data streaming” for details.
 
     ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_013.png)
+
+
+### Commandline options
+
+Usage:
+
+```
+java -jar /path/to/ppm.jar
+      [-h | --help]
+      [-d | --debug]
+      [-x | --dPPMProc]
+      -l <path> | --logFile=<path>
+      -u <ui_type> | --uiType=<ui_type>
+      -w <n> | --consoleWidth=<n>
+      [-x]
+```
