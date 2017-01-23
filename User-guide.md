@@ -161,3 +161,18 @@ java -jar /path/to/ppm.jar
     (optional) Use the (deprecated) monolithic PPM processor. This 
     module does the entire PPM processing - from raw data to frontend 
     (meter) value stream, incl. PPM ballistics.
+
+
+### Data streaming
+
+With the frontend set to consoleText the PPM streams all the peak values to stdout. In this mode the PPM does not implement any PPM integration, i.e. it just sends each peak value directly. This mode is useful if you want to employ the PPM program as capturing backend and send the data over a network connection. The usage scenario envisaged is a web application where the PPM runs on the server side and is invoked by the web server which then pipes the PPM data via a web socket to the client. The client has to implement the graphics and PPM ballistics itself. The streamed records have the following format:
+
+* Info record
+
+    ```json
+    {
+        'type':'info'
+        'value':<info_value>
+    }
+    ```
+* Sample record
