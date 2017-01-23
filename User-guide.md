@@ -171,8 +171,13 @@ With the frontend set to consoleText the PPM streams all the peak values to stdo
 
     ```json
     {
-        'type':'info'
-        'value':<info_value>
+        'type': 'info'
+        'value':'<info_value>'
     }
     ```
+
+    Sends a piece of information to the client, so the client can adjust. Provides the following fields:
+
+
+
 * Sample record
