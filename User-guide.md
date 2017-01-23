@@ -201,6 +201,7 @@ With the frontend set to consoleText the PPM streams all the peak values to stdo
 
 
 * Sample record
+
     ```json
     {
         'type': 'sample'
@@ -231,3 +232,36 @@ With the frontend set to consoleText the PPM streams all the peak values to stdo
         </dd>
     </dl>
 
+
+* Null record
+
+    ```json
+    {
+        'type':'null'
+    }
+    ```
+
+    Sent if an internal, transient error occured on the backend side. 
+    Just here for completeness. In most cases, clients can ignore this.
+
+
+### Issues
+
+* There's a problem when displaying the PPM frontend (`-u guiRadial`) 
+    in that the meter updates are rather jerky. As a workaround 
+    additionally specify the `-d` commandline option which brings 
+    up the debug window. Each time it's being updated it seems 
+    to force a meter redrawing as well, with the result that the 
+    meter updates smoothly. This issue is probably due to the way 
+    the underlying `javax.swing` framework operates.
+
+* The meter is likely to miss true peaks (i.e. peaks in the waveform) 
+    as it only catches sample peaks which may fall between waveform 
+    peaks. This results in an under-read of approx. 3dB.
+
+* There is an imbalance in processed frame size. Approx. every second 
+    cycle there are many samples, and the next cycle uses those samples 
+    that have been missed in the previous one. During that cycle the 
+    meter still gets the peak, albeit from a smaller sample base. 
+    Visually, the meter doesn't show any anomaly; it does not seem 
+    to be an issue.
