@@ -24,3 +24,21 @@ ppm-java requires
 * JackD audio server (Tested with version 1.9.10)
 
 Test setup was a Linux machine (Kubuntu 14); program hasn't been tested on other platforms.
+
+### Running
+
+* ppm-java requires a running instance of jackd.
+
+    ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_001.png)
+
+
+* Play any audio file with a media player that can use jackd. I used mpv:
+
+    `mpv --ao=jack <file>`
+
+    ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_002.png)
+
+
+* Start ppm-java with the guiRadial front end.
+
+    ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_003.png)
