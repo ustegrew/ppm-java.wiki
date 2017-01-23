@@ -107,3 +107,28 @@ java -jar /path/to/ppm.jar
       -w <n> | --consoleWidth=<n>
       [-x]
 ```
+
+`-u <ui_type>`
+or
+`--uiType=<ui_type>`
+
+(required). The frontend to use; Can have the following values:
+
+<dl>
+    <dt><code>guiRadial</code></dt>
+    <dd>
+        Classic PPM look. Unfortunately, there are problems with the graphics. See section 'Issues'.
+    </dd>
+    <dt><code>guiLinear</code></dt>
+    <dd>
+        Horizontal, linear bargraph.
+    </dd>
+    <dt><code>consoleLinear</code></dt>
+    <dd>
+        Horizontal linear bargraph on the console.
+    </dd>
+    <dt><code>consoleText</code></dt>
+    <dd>
+        Network data streaming. Will omit PPM ballistics if the option x is not used.
+    </dd>
+</dl>
