@@ -27,7 +27,7 @@ Test setup was a Linux machine (Kubuntu 14); program hasn't been tested on other
 
 ### Running
 
-* ppm-java requires a running instance of jackd.
+* `ppm-java` requires a running instance of `jackd`.
 
     ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_001.png)
 
@@ -39,6 +39,17 @@ Test setup was a Linux machine (Kubuntu 14); program hasn't been tested on other
     ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_002.png)
 
 
-* Start ppm-java with the guiRadial front end.
+* Start `ppm-java` with the `guiRadial` front end.
 
     ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_003.png)
+
+
+* This will bring up the meter frontend showing the audio level from the media file played.
+
+    ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_004.png)
+
+
+* You need to be sure that the media player and the `ppm-java` meter are connected.
+
+    ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_005.png)
+
