@@ -134,7 +134,7 @@ java -jar /path/to/ppm.jar
 
 * `-w <n>` or `--consoleWidth=<n>`
 
-    (required, if uiType is consoleLinear). The width of the console 
+    (required, if `uiType` is `consoleLinear`). The width of the console 
     based linear bargraph in characters (columns).
 
 
