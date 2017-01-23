@@ -178,6 +178,26 @@ With the frontend set to consoleText the PPM streams all the peak values to stdo
 
     Sends a piece of information to the client, so the client can adjust. Provides the following fields:
 
+    <dl>
+        <dt><code>type</code></dt>
+        <dd>
+            The type of record (i.e. info record).
+        </dd>
+        <dt><code>value</code></dt>
+        <dd>
+            The associated value. Possible values:<br/>
+            <dl>
+                <dt><code>event_meter_start</code></dt>
+                <dd>
+                    Notification - we are about to stream data.
+                </dd>
+                <dt><code>event_meter_stop</code></dt>
+                <dd>
+                    Notification - we are about to stop streaming.
+                </dd>
+            </dl>
+        </dd>
+    </dl>
 
 
 * Sample record
