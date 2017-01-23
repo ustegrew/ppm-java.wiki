@@ -130,3 +130,33 @@ java -jar /path/to/ppm.jar
             Network data streaming. Will omit PPM ballistics if the option x is not used.
         </dd>
     </dl>
+
+
+* `-w <n>` or `--consoleWidth=<n>`
+
+    (required). The frontend to use; Can have the following values:
+
+
+* `-l <path>` or `--logFile=<path>`
+
+    (required) The path to the log file.
+
+
+* `-h` or `--help`
+
+    (optional) Prints the usage information onto the console and quits.
+
+
+* `-d` or `--debug`
+
+    (optional) Shows the debug window. The program prints live runtime 
+    statistics onto the window. It's recommended to use this option 
+    when you use the PPM GUI frontend (See section “Issues”)
+    
+
+
+* `-x` or `--dPPMProc`
+
+    (optional) Use the (deprecated) monolithic PPM processor. This 
+    module does the entire PPM processing - from raw data to frontend 
+    (meter) value stream, incl. PPM ballistics.
