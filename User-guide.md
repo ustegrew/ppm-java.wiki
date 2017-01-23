@@ -69,3 +69,25 @@ Most frontends feature peak indication on each channel. On a graphical frontend 
 |  0 ...          | LED red       | Element red    |
 
 
+* A PPM front end with a look resembling a physical PPM.
+
+    Note: Due to javax.swing internals  on the test setup the meter needles didn't 
+    update smoothly. See section “Graphics issues” below for details.
+
+    ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_010.png)
+
+
+* A horizontal LED bar graph display.
+
+    ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_011.png)
+
+
+* A horizontal bar graph (on the console).
+
+    ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_012.png)
+
+
+* Text stream. Useful to stream the data over a network (e.g. via a web socket). The data is 
+  streamed in JSON format. See section “Data streaming” for details.
+
+    ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_013.png)
