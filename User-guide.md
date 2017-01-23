@@ -165,7 +165,7 @@ java -jar /path/to/ppm.jar
 
 ### Data streaming
 
-With the frontend set to consoleText the PPM streams all the peak values to stdout. In this mode the PPM does not implement any PPM integration, i.e. it just sends each peak value directly. This mode is useful if you want to employ the PPM program as capturing backend and send the data over a network connection. The usage scenario envisaged is a web application where the PPM runs on the server side and is invoked by the web server which then pipes the PPM data via a web socket to the client. The client has to implement the graphics and PPM ballistics itself. The streamed records have the following format:
+With the frontend set to consoleText the PPM streams all the peak values to stdout. In this mode the PPM does not implement any PPM integration, i.e. it just sends each peak value directly. This mode is useful if you want to employ the PPM program as capturing backend and send the data over a network connection. The usage scenario envisaged is a web application where the PPM runs on the server side and is invoked by the web server which then pipes the PPM data via a web socket to the client. The client has to implement the graphics and PPM ballistics itself. The streamed records are in JSON format and have the following format:
 
 * Info record
 
@@ -201,3 +201,33 @@ With the frontend set to consoleText the PPM streams all the peak values to stdo
 
 
 * Sample record
+    ```json
+    {
+        'type': 'sample'
+        'value':'<float_value>'
+        'port': '<int_value>'
+    }
+    ```
+
+    A peak sample. This is the actual data for the GUI meter. 
+    We only send peak values, no interpolated values (i.e. data 
+    contains no PPM ballistics); the client has to implement 
+    all the presentation specific behaviour. Provides the 
+    following fields:
+
+    <dl>
+        <dt><code>type</code></dt>
+        <dd>
+            The type of record (i.e. sample record)
+        </dd>
+        <dt><code>value</code></dt>
+        <dd>
+            The peak value (float)
+        </dd>
+        <dt><code>port</code></dt>
+        <dd>
+            The port (left channel or right channel) for which the data 
+	    is destined. 0 (zero) means left channel, 1 means right channel.
+        </dd>
+    </dl>
+
