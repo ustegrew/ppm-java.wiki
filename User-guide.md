@@ -17,3 +17,10 @@ The audio level maps to the meter scale as:
 | -  4dB ..   0dB      | 6 .. 7     |
 |    0dB ....          | 7          |
 
+### System requirements
+
+ppm-java requires
+* Java (Tested with Java 1.8.)
+* JackD audio server (Tested with version 1.9.10)
+
+Test setup was a Linux machine (Kubuntu 14); program hasn't been tested on other platforms.
