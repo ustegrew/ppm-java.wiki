@@ -6,16 +6,17 @@ ppm-java is a BBC Type II Peak Programme Meter indicating the level of a stereo 
 
 The audio level maps to the meter scale as:
 
-| Input level [dB]     | Meter mark |
-| -------------------: | ---------- |
-| -130dB .. -24dB      | 0 .. 1     |
-| - 24dB .. -20dB      | 1 .. 2     |
-| - 20dB .. -16dB      | 2 .. 3     |
-| - 16dB .. -12dB      | 3 .. 4     |
-| - 12dB .. - 8dB      | 4 .. 5     |
-| -  8dB .. - 4dB      | 5 .. 6     |
-| -  4dB ..   0dB      | 6 .. 7     |
-|    0dB ....          | 7          |
+| Input level [dB] | Meter mark |
+| ---------------: | ---------- |
+| -130 .. -24      | 0 .. 1     |
+| - 24 .. -20      | 1 .. 2     |
+| - 20 .. -16      | 2 .. 3     |
+| - 16 .. -12      | 3 .. 4     |
+| - 12 .. - 8      | 4 .. 5     |
+| -  8 .. - 4      | 5 .. 6     |
+| -  4 ..   0      | 6 .. 7     |
+|    0 ....        | 7          |
+
 
 ### System requirements
 
@@ -24,6 +25,7 @@ ppm-java requires
 * JackD audio server (Tested with version 1.9.10)
 
 Test setup was a Linux machine (Kubuntu 14); program hasn't been tested on other platforms.
+
 
 ### Running
 
@@ -52,4 +54,18 @@ Test setup was a Linux machine (Kubuntu 14); program hasn't been tested on other
 * You need to be sure that the media player and the `ppm-java` meter are connected.
 
     ![](https://github.com/ustegrew/ppm-java/blob/master/doc/ppm_java/user/img/sshot_005.png)
+
+
+### Front ends
+
+`ppm-java` offers four different front ends (Commandline option `-u`). Two are using a graphical user interface, the others work inside the console from which you started `ppm-java`.
+
+Most frontends feature peak indication on each channel. On a graphical frontend there's an LED, and on a commandline frontend the resp. indicator element changes color. The exception is the text streaming frontend; that one does no peak indication as it's up to the recipient to implement that.
+
+| Level [dB]      | Graphical UI  | Commandline UI |
+| --------------: | ------------- | -------------- |
+| -130 .. -4      | No indication | No indication  |
+|    -4 .. 0      | LED yellow    | Element orange |
+|  0 ...          | LED red       | Element red    |
+
 
